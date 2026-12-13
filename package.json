@@ -1,0 +1,15 @@
+{
+  "name": "magpie-fix-maxitems",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Magpie gateway middleware: repair non-numeric JSON-Schema numeric constraints (maxItems etc.) emitted by some agents, which Google rejects with 400.",
+  "magpie": {
+    "middleware": "./fix-maxitems.middleware.js",
+    "name": "fix-maxitems",
+    "summary": {
+      "en": "Drop invalid non-numeric JSON-Schema numeric constraints (e.g. maxItems: true) from tool declarations before upstream validation.",
+      "zh": "Drop invalid non-numeric JSON-Schema numeric constraints from tool declarations before upstream validation."
+    }
+  }
+}
